@@ -4,3 +4,5 @@
 
 /.vs/MundiStudio.slnx
 /obj/Debug/net11.0-windows
+/obj
+/.vs/ProjectEvaluation
